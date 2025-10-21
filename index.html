@@ -1,0 +1,1116 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لغة - تعلم أهم كلمات وعبارات اللغة الإنجليزية</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* أنماط عامة */
+        :root {
+            --primary: #4361ee;
+            --secondary: #3a0ca3;
+            --accent: #4cc9f0;
+            --light: #f8f9fa;
+            --dark: #212529;
+            --success: #4bb543;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f7fa;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+        
+        .section-title h2 {
+            font-size: 2.2rem;
+            color: var(--secondary);
+            display: inline-block;
+            padding-bottom: 10px;
+        }
+        
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 80px;
+            height: 4px;
+            background: var(--accent);
+            bottom: 0;
+            right: 50%;
+            transform: translateX(50%);
+        }
+        
+        /* أنماط الرأس */
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 15px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1.8rem;
+            font-weight: bold;
+        }
+        
+        .logo i {
+            color: var(--accent);
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin-left: 20px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+        
+        nav ul li a:hover, nav ul li a.active {
+            background-color: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+        
+        /* أنماط المحتوى الرئيسي */
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            color: white;
+            text-align: center;
+            padding: 120px 0;
+            margin-bottom: 60px;
+        }
+        
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 700px;
+            margin: 0 auto 30px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background: var(--accent);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 30px;
+            text-decoration: none;
+            transition: all 0.3s;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .btn:hover {
+            background: #3ab0d5;
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+        }
+        
+        .btn-large {
+            padding: 15px 40px;
+            font-size: 1.1rem;
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 60px;
+        }
+        
+        .feature {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s;
+        }
+        
+        .feature:hover {
+            transform: translateY(-10px);
+        }
+        
+        .feature i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        
+        .feature h3 {
+            margin-bottom: 15px;
+            color: var(--secondary);
+        }
+        
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+        
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+        
+        .card-img {
+            height: 180px;
+            background-size: cover;
+            background-position: center;
+        }
+        
+        .card-content {
+            padding: 20px;
+        }
+        
+        .card h3 {
+            margin-bottom: 10px;
+            color: var(--secondary);
+        }
+        
+        .card p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        /* أنماط صفحات المحتوى */
+        .content-page {
+            background: white;
+            border-radius: 10px;
+            padding: 40px;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+        
+        .content-page h2 {
+            color: var(--secondary);
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 2px solid #f0f0f0;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .content-page h2 i {
+            color: var(--accent);
+        }
+        
+        .word-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .word-item {
+            background: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            border-right: 4px solid var(--primary);
+            transition: all 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .word-item:hover {
+            background: #f0f4ff;
+            transform: translateX(-5px);
+        }
+        
+        .word-item strong {
+            color: var(--primary);
+            display: block;
+            margin-bottom: 8px;
+            font-size: 1.2rem;
+        }
+        
+        .word-item .pronunciation {
+            color: #666;
+            font-style: italic;
+            margin-bottom: 8px;
+            font-size: 0.9rem;
+        }
+        
+        .word-item .meaning {
+            color: var(--dark);
+        }
+        
+        /* أنماط التذييل */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 50px 0 20px;
+            margin-top: 50px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .footer-section h3 {
+            margin-bottom: 20px;
+            color: var(--accent);
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-section h3:after {
+            content: '';
+            position: absolute;
+            width: 50px;
+            height: 3px;
+            background: var(--primary);
+            bottom: 0;
+            right: 0;
+        }
+        
+        .footer-section p {
+            margin-bottom: 15px;
+        }
+        
+        .footer-section ul {
+            list-style: none;
+        }
+        
+        .footer-section ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-section ul li a {
+            color: #ddd;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-section ul li a:hover {
+            color: var(--accent);
+            padding-right: 5px;
+        }
+        
+        .social-links {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: white;
+            transition: all 0.3s;
+        }
+        
+        .social-links a:hover {
+            background: var(--primary);
+            transform: translateY(-3px);
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 0.9rem;
+            color: #aaa;
+        }
+        
+        /* أنماط للجوال */
+        @media (max-width: 768px) {
+            .header-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            nav ul {
+                margin-top: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            nav ul li {
+                margin: 5px;
+            }
+            
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .section-title h2 {
+                font-size: 1.8rem;
+            }
+            
+            .content-page {
+                padding: 25px;
+            }
+        }
+        
+        /* شريط التقدم */
+        .progress-container {
+            width: 100%;
+            height: 8px;
+            background: #e0e0e0;
+            position: fixed;
+            top: 0;
+            right: 0;
+            z-index: 1001;
+        }
+        
+        .progress-bar {
+            height: 8px;
+            background: var(--accent);
+            width: 0%;
+            transition: width 0.3s;
+        }
+    </style>
+</head>
+<body>
+    <!-- شريط التقدم -->
+    <div class="progress-container">
+        <div class="progress-bar" id="progressBar"></div>
+    </div>
+
+    <!-- رأس الموقع -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-language"></i>
+                    <span>لغة</span>
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#home" class="active">الرئيسية</a></li>
+                        <li><a href="#words">الكلمات</a></li>
+                        <li><a href="#verbs">الأفعال</a></li>
+                        <li><a href="#adjectives">الصفات</a></li>
+                        <li><a href="#phrases">العبارات</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- قسم البطل -->
+    <section class="hero" id="home">
+        <div class="container">
+            <h1>موقع "لغة" لتعلم الإنجليزية</h1>
+            <p>اكتشف أهم 100 كلمة، فعل، صفة وعبارة في اللغة الإنجليزية مع الترجمة والنطق والمثال</p>
+            <a href="#words" class="btn btn-large">ابدأ الرحلة</a>
+        </div>
+    </section>
+
+    <!-- المميزات -->
+    <section class="container">
+        <div class="section-title">
+            <h2>لماذا تتعلم مع "لغة"؟</h2>
+        </div>
+        
+        <div class="features">
+            <div class="feature">
+                <i class="fas fa-bolt"></i>
+                <h3>تعلم سريع</h3>
+                <p>ركز على الكلمات والعبارات الأكثر استخداماً في اللغة الإنجليزية</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-volume-up"></i>
+                <h3>نطق صحيح</h3>
+                <p>استمع للنطق الصحيح لكل كلمة وعبارة لتحسين مهاراتك</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-mobile-alt"></i>
+                <h3>متوافق مع الجوال</h3>
+                <p>تعلم في أي وقت ومن أي مكان عبر هاتفك المحمول</p>
+            </div>
+            <div class="feature">
+                <i class="fas fa-chart-line"></i>
+                <h3>تتبع التقدم</h3>
+                <p>تابع تقدمك في تعلم الكلمات والعبارات الجديدة</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- بطاقات التصفح -->
+    <section class="container">
+        <div class="section-title">
+            <h2>اكتشف محتوى "لغة"</h2>
+        </div>
+        
+        <div class="cards">
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
+                <div class="card-content">
+                    <h3>أهم 100 كلمة إنجليزية</h3>
+                    <p>تعلم أهم 100 كلمة شائعة في اللغة الإنجليزية مع الترجمة والنطق</p>
+                    <a href="#words" class="btn">استعرض الكلمات</a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1509228468518-180dd4864904?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
+                <div class="card-content">
+                    <h3>أهم 100 فعل إنجليزي</h3>
+                    <p>تعلم أهم 100 فعل مستخدم في اللغة الإنجليزية مع تصريفاتها</p>
+                    <a href="#verbs" class="btn">استعرض الأفعال</a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1434030216411-0b793f4b4173?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
+                <div class="card-content">
+                    <h3>أهم 100 صفة إنجليزية</h3>
+                    <p>تعلم أهم 100 صفة شائعة في اللغة الإنجليزية مع معانيها</p>
+                    <a href="#adjectives" class="btn">استعرض الصفات</a>
+                </div>
+            </div>
+            
+            <div class="card">
+                <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1523240795612-9a054b0db644?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80');"></div>
+                <div class="card-content">
+                    <h3>أهم 100 عبارة إنجليزية</h3>
+                    <p>تعلم أهم 100 عبارة مستخدمة في المحادثات اليومية</p>
+                    <a href="#phrases" class="btn">استعرض العبارات</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- صفحة أهم 100 كلمة -->
+    <section class="content-page" id="words">
+        <h2><i class="fas fa-font"></i> أهم 100 كلمة إنجليزية</h2>
+        <div class="word-list">
+            <!-- سيتم عرض 20 كلمة كمثال -->
+            <div class="word-item">
+                <strong>the</strong>
+                <span class="pronunciation">/ðə/</span>
+                <span class="meaning">أداة تعريف</span>
+            </div>
+            <div class="word-item">
+                <strong>of</strong>
+                <span class="pronunciation">/əv/</span>
+                <span class="meaning">من، ل</span>
+            </div>
+            <div class="word-item">
+                <strong>and</strong>
+                <span class="pronunciation">/ænd/</span>
+                <span class="meaning">و</span>
+            </div>
+            <div class="word-item">
+                <strong>to</strong>
+                <span class="pronunciation">/tuː/</span>
+                <span class="meaning">إلى</span>
+            </div>
+            <div class="word-item">
+                <strong>a</strong>
+                <span class="pronunciation">/ə/</span>
+                <span class="meaning">أداة تنكير</span>
+            </div>
+            <div class="word-item">
+                <strong>in</strong>
+                <span class="pronunciation">/ɪn/</span>
+                <span class="meaning">في</span>
+            </div>
+            <div class="word-item">
+                <strong>is</strong>
+                <span class="pronunciation">/ɪz/</span>
+                <span class="meaning">يكون (للمفرد)</span>
+            </div>
+            <div class="word-item">
+                <strong>you</strong>
+                <span class="pronunciation">/juː/</span>
+                <span class="meaning">أنت</span>
+            </div>
+            <div class="word-item">
+                <strong>that</strong>
+                <span class="pronunciation">/ðæt/</span>
+                <span class="meaning">ذلك</span>
+            </div>
+            <div class="word-item">
+                <strong>it</strong>
+                <span class="pronunciation">/ɪt/</span>
+                <span class="meaning">هو/هي (لغير العاقل)</span>
+            </div>
+            <div class="word-item">
+                <strong>he</strong>
+                <span class="pronunciation">/hiː/</span>
+                <span class="meaning">هو</span>
+            </div>
+            <div class="word-item">
+                <strong>was</strong>
+                <span class="pronunciation">/wəz/</span>
+                <span class="meaning">كان (للمفرد)</span>
+            </div>
+            <div class="word-item">
+                <strong>for</strong>
+                <span class="pronunciation">/fɔːr/</span>
+                <span class="meaning">لأجل</span>
+            </div>
+            <div class="word-item">
+                <strong>on</strong>
+                <span class="pronunciation">/ɒn/</span>
+                <span class="meaning">على</span>
+            </div>
+            <div class="word-item">
+                <strong>are</strong>
+                <span class="pronunciation">/ɑːr/</span>
+                <span class="meaning">يكون (للجمع)</span>
+            </div>
+            <div class="word-item">
+                <strong>as</strong>
+                <span class="pronunciation">/æz/</span>
+                <span class="meaning">كما، بينما</span>
+            </div>
+            <div class="word-item">
+                <strong>with</strong>
+                <span class="pronunciation">/wɪð/</span>
+                <span class="meaning">مع</span>
+            </div>
+            <div class="word-item">
+                <strong>his</strong>
+                <span class="pronunciation">/hɪz/</span>
+                <span class="meaning">له</span>
+            </div>
+            <div class="word-item">
+                <strong>they</strong>
+                <span class="pronunciation">/ðeɪ/</span>
+                <span class="meaning">هم</span>
+            </div>
+            <div class="word-item">
+                <strong>I</strong>
+                <span class="pronunciation">/aɪ/</span>
+                <span class="meaning">أنا</span>
+            </div>
+            <!-- يمكن إضافة 80 كلمة أخرى هنا -->
+        </div>
+    </section>
+
+    <!-- صفحة أهم 100 فعل -->
+    <section class="content-page" id="verbs">
+        <h2><i class="fas fa-running"></i> أهم 100 فعل إنجليزي</h2>
+        <div class="word-list">
+            <!-- سيتم عرض 20 فعل كمثال -->
+            <div class="word-item">
+                <strong>be</strong>
+                <span class="pronunciation">/biː/</span>
+                <span class="meaning">يكون - was/were - been</span>
+            </div>
+            <div class="word-item">
+                <strong>have</strong>
+                <span class="pronunciation">/hæv/</span>
+                <span class="meaning">يملك - had - had</span>
+            </div>
+            <div class="word-item">
+                <strong>do</strong>
+                <span class="pronunciation">/duː/</span>
+                <span class="meaning">يفعل - did - done</span>
+            </div>
+            <div class="word-item">
+                <strong>say</strong>
+                <span class="pronunciation">/seɪ/</span>
+                <span class="meaning">يقول - said - said</span>
+            </div>
+            <div class="word-item">
+                <strong>go</strong>
+                <span class="pronunciation">/ɡoʊ/</span>
+                <span class="meaning">يذهب - went - gone</span>
+            </div>
+            <div class="word-item">
+                <strong>get</strong>
+                <span class="pronunciation">/ɡet/</span>
+                <span class="meaning">يحصل - got - gotten</span>
+            </div>
+            <div class="word-item">
+                <strong>make</strong>
+                <span class="pronunciation">/meɪk/</span>
+                <span class="meaning">يصنع - made - made</span>
+            </div>
+            <div class="word-item">
+                <strong>know</strong>
+                <span class="pronunciation">/noʊ/</span>
+                <span class="meaning">يعرف - knew - known</span>
+            </div>
+            <div class="word-item">
+                <strong>think</strong>
+                <span class="pronunciation">/θɪŋk/</span>
+                <span class="meaning">يفكر - thought - thought</span>
+            </div>
+            <div class="word-item">
+                <strong>take</strong>
+                <span class="pronunciation">/teɪk/</span>
+                <span class="meaning">يأخذ - took - taken</span>
+            </div>
+            <div class="word-item">
+                <strong>see</strong>
+                <span class="pronunciation">/siː/</span>
+                <span class="meaning">يرى - saw - seen</span>
+            </div>
+            <div class="word-item">
+                <strong>come</strong>
+                <span class="pronunciation">/kʌm/</span>
+                <span class="meaning">يأتي - came - come</span>
+            </div>
+            <div class="word-item">
+                <strong>want</strong>
+                <span class="pronunciation">/wɒnt/</span>
+                <span class="meaning">يريد - wanted - wanted</span>
+            </div>
+            <div class="word-item">
+                <strong>look</strong>
+                <span class="pronunciation">/lʊk/</span>
+                <span class="meaning">ينظر - looked - looked</span>
+            </div>
+            <div class="word-item">
+                <strong>use</strong>
+                <span class="pronunciation">/juːz/</span>
+                <span class="meaning">يستخدم - used - used</span>
+            </div>
+            <div class="word-item">
+                <strong>find</strong>
+                <span class="pronunciation">/faɪnd/</span>
+                <span class="meaning">يجد - found - found</span>
+            </div>
+            <div class="word-item">
+                <strong>give</strong>
+                <span class="pronunciation">/ɡɪv/</span>
+                <span class="meaning">يعطي - gave - given</span>
+            </div>
+            <div class="word-item">
+                <strong>tell</strong>
+                <span class="pronunciation">/tel/</span>
+                <span class="meaning">يخبر - told - told</span>
+            </div>
+            <div class="word-item">
+                <strong>work</strong>
+                <span class="pronunciation">/wɜːrk/</span>
+                <span class="meaning">يعمل - worked - worked</span>
+            </div>
+            <div class="word-item">
+                <strong>call</strong>
+                <span class="pronunciation">/kɔːl/</span>
+                <span class="meaning">يتصل - called - called</span>
+            </div>
+            <!-- يمكن إضافة 80 فعل آخر هنا -->
+        </div>
+    </section>
+
+    <!-- صفحة أهم 100 صفة -->
+    <section class="content-page" id="adjectives">
+        <h2><i class="fas fa-palette"></i> أهم 100 صفة إنجليزية</h2>
+        <div class="word-list">
+            <!-- سيتم عرض 20 صفة كمثال -->
+            <div class="word-item">
+                <strong>good</strong>
+                <span class="pronunciation">/ɡʊd/</span>
+                <span class="meaning">جيد</span>
+            </div>
+            <div class="word-item">
+                <strong>new</strong>
+                <span class="pronunciation">/njuː/</span>
+                <span class="meaning">جديد</span>
+            </div>
+            <div class="word-item">
+                <strong>first</strong>
+                <span class="pronunciation">/fɜːrst/</span>
+                <span class="meaning">أول</span>
+            </div>
+            <div class="word-item">
+                <strong>last</strong>
+                <span class="pronunciation">/læst/</span>
+                <span class="meaning">آخر</span>
+            </div>
+            <div class="word-item">
+                <strong>long</strong>
+                <span class="pronunciation">/lɒŋ/</span>
+                <span class="meaning">طويل</span>
+            </div>
+            <div class="word-item">
+                <strong>great</strong>
+                <span class="pronunciation">/ɡreɪt/</span>
+                <span class="meaning">عظيم</span>
+            </div>
+            <div class="word-item">
+                <strong>little</strong>
+                <span class="pronunciation">/ˈlɪt.əl/</span>
+                <span class="meaning">صغير</span>
+            </div>
+            <div class="word-item">
+                <strong>own</strong>
+                <span class="pronunciation">/oʊn/</span>
+                <span class="meaning">خاص</span>
+            </div>
+            <div class="word-item">
+                <strong>other</strong>
+                <span class="pronunciation">/ˈʌð.ər/</span>
+                <span class="meaning">آخر</span>
+            </div>
+            <div class="word-item">
+                <strong>old</strong>
+                <span class="pronunciation">/oʊld/</span>
+                <span class="meaning">قديم</span>
+            </div>
+            <div class="word-item">
+                <strong>right</strong>
+                <span class="pronunciation">/raɪt/</span>
+                <span class="meaning">صحيح/يمين</span>
+            </div>
+            <div class="word-item">
+                <strong>big</strong>
+                <span class="pronunciation">/bɪɡ/</span>
+                <span class="meaning">كبير</span>
+            </div>
+            <div class="word-item">
+                <strong>high</strong>
+                <span class="pronunciation">/haɪ/</span>
+                <span class="meaning">عالي</span>
+            </div>
+            <div class="word-item">
+                <strong>different</strong>
+                <span class="pronunciation">/ˈdɪf.ər.ənt/</span>
+                <span class="meaning">مختلف</span>
+            </div>
+            <div class="word-item">
+                <strong>small</strong>
+                <span class="pronunciation">/smɔːl/</span>
+                <span class="meaning">صغير</span>
+            </div>
+            <div class="word-item">
+                <strong>large</strong>
+                <span class="pronunciation">/lɑːrdʒ/</span>
+                <span class="meaning">كبير</span>
+            </div>
+            <div class="word-item">
+                <strong>next</strong>
+                <span class="pronunciation">/nekst/</span>
+                <span class="meaning">تالي</span>
+            </div>
+            <div class="word-item">
+                <strong>early</strong>
+                <span class="pronunciation">/ˈɜːr.li/</span>
+                <span class="meaning">مبكر</span>
+            </div>
+            <div class="word-item">
+                <strong>young</strong>
+                <span class="pronunciation">/jʌŋ/</span>
+                <span class="meaning">شاب</span>
+            </div>
+            <div class="word-item">
+                <strong>important</strong>
+                <span class="pronunciation">/ɪmˈpɔːr.tənt/</span>
+                <span class="meaning">مهم</span>
+            </div>
+            <!-- يمكن إضافة 80 صفة أخرى هنا -->
+        </div>
+    </section>
+
+    <!-- صفحة أهم 100 عبارة -->
+    <section class="content-page" id="phrases">
+        <h2><i class="fas fa-comments"></i> أهم 100 عبارة إنجليزية</h2>
+        <div class="word-list">
+            <!-- سيتم عرض 20 عبارة كمثال -->
+            <div class="word-item">
+                <strong>Hello</strong>
+                <span class="pronunciation">/həˈloʊ/</span>
+                <span class="meaning">مرحباً</span>
+            </div>
+            <div class="word-item">
+                <strong>How are you?</strong>
+                <span class="pronunciation">/haʊ ɑːr juː/</span>
+                <span class="meaning">كيف حالك؟</span>
+            </div>
+            <div class="word-item">
+                <strong>What's your name?</strong>
+                <span class="pronunciation">/wʌts jɔːr neɪm/</span>
+                <span class="meaning">ما اسمك؟</span>
+            </div>
+            <div class="word-item">
+                <strong>My name is...</strong>
+                <span class="pronunciation">/maɪ neɪm ɪz/</span>
+                <span class="meaning">اسمي...</span>
+            </div>
+            <div class="word-item">
+                <strong>Nice to meet you</strong>
+                <span class="pronunciation">/naɪs tə miːt juː/</span>
+                <span class="meaning">سعيد بلقائك</span>
+            </div>
+            <div class="word-item">
+                <strong>Thank you</strong>
+                <span class="pronunciation">/θæŋk juː/</span>
+                <span class="meaning">شكراً</span>
+            </div>
+            <div class="word-item">
+                <strong>You're welcome</strong>
+                <span class="pronunciation">/jɔːr ˈwel.kəm/</span>
+                <span class="meaning">عفوًا</span>
+            </div>
+            <div class="word-item">
+                <strong>Excuse me</strong>
+                <span class="pronunciation">/ɪkˈskjuːz miː/</span>
+                <span class="meaning">اعذرني</span>
+            </div>
+            <div class="word-item">
+                <strong>I'm sorry</strong>
+                <span class="pronunciation">/aɪm ˈsɒr.i/</span>
+                <span class="meaning">أنا آسف</span>
+            </div>
+            <div class="word-item">
+                <strong>Goodbye</strong>
+                <span class="pronunciation">/ɡʊdˈbaɪ/</span>
+                <span class="meaning">مع السلامة</span>
+            </div>
+            <div class="word-item">
+                <strong>See you later</strong>
+                <span class="pronunciation">/siː juː ˈleɪ.tər/</span>
+                <span class="meaning">أراك لاحقاً</span>
+            </div>
+            <div class="word-item">
+                <strong>Yes</strong>
+                <span class="pronunciation">/jes/</span>
+                <span class="meaning">نعم</span>
+            </div>
+            <div class="word-item">
+                <strong>No</strong>
+                            <div class="word-item">
+                <strong>No</strong>
+                <span class="pronunciation">/noʊ/</span>
+                <span class="meaning">لا</span>
+            </div>
+            <div class="word-item">
+                <strong>Please</strong>
+                <span class="pronunciation">/pliːz/</span>
+                <span class="meaning">من فضلك</span>
+            </div>
+            <div class="word-item">
+                <strong>I don't understand</strong>
+                <span class="pronunciation">/aɪ doʊnt ˌʌn.dərˈstænd/</span>
+                <span class="meaning">أنا لا أفهم</span>
+            </div>
+            <div class="word-item">
+                <strong>Can you help me?</strong>
+                <span class="pronunciation">/kæn juː help miː/</span>
+                <span class="meaning">هل يمكنك مساعدتي؟</span>
+            </div>
+            <div class="word-item">
+                <strong>Where is...?</strong>
+                <span class="pronunciation">/wer ɪz/</span>
+                <span class="meaning">أين...؟</span>
+            </div>
+            <div class="word-item">
+                <strong>How much is this?</strong>
+                <span class="pronunciation">/haʊ mʌtʃ ɪz ðɪs/</span>
+                <span class="meaning">كم ثمن هذا؟</span>
+            </div>
+            <div class="word-item">
+                <strong>I like...</strong>
+                <span class="pronunciation">/aɪ laɪk/</span>
+                <span class="meaning">أحب...</span>
+            </div>
+            <div class="word-item">
+                <strong>I don't like...</strong>
+                <span class="pronunciation">/aɪ doʊnt laɪk/</span>
+                <span class="meaning">أنا لا أحب...</span>
+            </div>
+            <!-- يمكن إضافة 80 عبارة أخرى هنا -->
+        </div>
+    </section>
+
+    <!-- تذييل الصفحة -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>عن "لغة"</h3>
+                    <p>موقع "لغة" هو منصة تعليمية تهدف إلى مساعدة المتعلمين العرب على إتقان أساسيات اللغة الإنجليزية من خلال تقديم أهم الكلمات والعبارات المستخدمة في الحياة اليومية.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#home">الرئيسية</a></li>
+                        <li><a href="#words">الكلمات</a></li>
+                        <li><a href="#verbs">الأفعال</a></li>
+                        <li><a href="#adjectives">الصفات</a></li>
+                        <li><a href="#phrases">العبارات</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>اتصل بنا</h3>
+                    <p><i class="fas fa-envelope"></i> info@lugha.com</p>
+                    <p><i class="fas fa-phone"></i> +966 123 456 789</p>
+                    <p><i class="fas fa-map-marker-alt"></i> الرياض، المملكة العربية السعودية</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>جميع الحقوق محفوظة &copy; 2023 موقع "لغة"</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // إضافة تأثيرات تفاعلية بسيطة
+        document.addEventListener('DOMContentLoaded', function() {
+            // إضافة تأثير التمرير السلس للروابط
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    
+                    const targetId = this.getAttribute('href');
+                    if(targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if(targetElement) {
+                        window.scrollTo({
+                            top: targetElement.offsetTop - 80,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+            
+            // إضافة تأثيرات للبطاقات عند التمرير
+            const cards = document.querySelectorAll('.card');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if(entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            cards.forEach(card => {
+                card.style.opacity = 0;
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s, transform 0.5s';
+                observer.observe(card);
+            });
+            
+            // تحديث شريط التقدم
+            window.onscroll = function() {
+                updateProgressBar();
+            };
+            
+            function updateProgressBar() {
+                const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+                const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+                const scrolled = (winScroll / height) * 100;
+                document.getElementById("progressBar").style.width = scrolled + "%";
+            }
+            
+            // إضافة تأثيرات للكلمات عند التمرير
+            const wordItems = document.querySelectorAll('.word-item');
+            const wordObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if(entry.isIntersecting) {
+                        entry.target.style.opacity = 1;
+                        entry.target.style.transform = 'translateX(0)';
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            wordItems.forEach(item => {
+                item.style.opacity = 0;
+                item.style.transform = 'translateX(20px)';
+                item.style.transition = 'opacity 0.5s, transform 0.5s';
+                wordObserver.observe(item);
+            });
+            
+            // تحديث القائمة النشطة أثناء التمرير
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('nav a');
+            
+            window.addEventListener('scroll', () => {
+                let current = '';
+                sections.forEach(section => {
+                    const sectionTop = section.offsetTop;
+                    const sectionHeight = section.clientHeight;
+                    if(scrollY >= (sectionTop - 200)) {
+                        current = section.getAttribute('id');
+                    }
+                });
+                
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if(link.getAttribute('href') === `#${current}`) {
+                        link.classList.add('active');
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
